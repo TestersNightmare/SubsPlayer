@@ -20,7 +20,7 @@ SubsPlayer is not only a Windows video player, but also a subtitle editor built 
 * **Enter player-only mode in one click:** right-click **Switch layout** to hide the subtitle browser and give the video the main window. Left-click the button to cycle through editing layouts. The app remembers the layout and player mode when you close it.
 * **Edit subtitles in player-only mode:** enable **Edit subtitles in player** in Settings, then click the active external subtitle area near the bottom of the video. Playback pauses and a floating editor opens for source text, translation, timing, and styling. Save and resume when finished.
 * **Segment transcription with translation:** choose a video time range and language to fill in missing dialogue, optionally translating it with AI and adding the results to the current subtitles.
-* **More subtitle tools:** right-click to retranslate, merge, split, or shift selected rows; use rectangular or custom four-point OCR; export ASS / SRT or multiple versions in a ZIP.
+* **More subtitle tools:** right-click to retranslate, merge, split, or shift selected rows; use left-click rectangular OCR or right-click to open custom four-point OCR; export ASS / SRT or multiple versions in a ZIP.
 
 > Automatic transcription and translation for videos without subtitles require a valid Gemini API key and access to the AI service. Simultaneous translation uses your current translation settings, including target language, glossary, and bilingual order. Playback, manual editing, and local subtitle synchronization do not require AI credentials.
 
