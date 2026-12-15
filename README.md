@@ -43,7 +43,7 @@ SubsPlayer is not only a Windows video player, but also a subtitle editor built 
 
 ### Hard-sub OCR
 
-![OCR region select](Screenshot/main1ass.jpg)
+![OCR region select](Screenshot/main1ass.gif)
 
 > ① Click **OCR** in the editor → ② drag-select the burned-in text on the video → ③ recognize & translate, then insert at the current time.
 

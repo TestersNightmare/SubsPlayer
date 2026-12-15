@@ -43,7 +43,7 @@ SubsPlayer 不仅仅是一款 Windows 视频播放器，也是一款面向字幕
 
 ### OCR 框选硬字幕
 
-![OCR 框选](Screenshot/main1ass.jpg)
+![OCR 框选](Screenshot/main1ass.gif)
 
 > ① 点击编辑区 **OCR** → ② 在画面上拖拽框选硬字幕区域 → ③ 识别并翻译，结果自动插入当前时点
 
